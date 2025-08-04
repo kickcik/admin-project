@@ -77,7 +77,7 @@ form.addEventListener('submit', function(e){
   localStorage.setItem("userInfo", JSON.stringify(user));
 
   // 다른 페이지로 이동
-  location.href = "http://127.0.0.1:5500/inner_html/result.html";
+  location.href = "inner_html/result.html";
 })
 
 // 다크모드

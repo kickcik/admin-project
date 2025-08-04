@@ -1,0 +1,104 @@
+html,
+body {
+  font-family: "Do Hyeon", sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.result-box {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 500px;
+  margin: 80px auto;
+  text-align: center;
+  font-family: 'Do Hyeon', sans-serif;
+}
+
+.result-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.result-box p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.user-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+  text-align: left;
+}
+
+.user-info li {
+  display: block;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 18px;
+  border: none    ;
+}
+
+.user-info li span.label {
+  width: 120px;              /* ← 왼쪽 정렬용 고정 너비 */
+  font-weight: bold;
+  color: #4a90e2;
+  flex-shrink: 0;
+}
+
+.user-info li span.value {
+  flex-grow: 1;
+  color: #333;
+}
+
+.user-info li strong {
+  display: block;       /* 레이블을 블록으로 만들어 한 줄 차지 */
+  color: #4a90e2;
+  margin-bottom: 6px;   /* 레이블과 값 사이 간격 */
+}
+
+.user-info li {
+  color: #333;
+}
+
+.btn-back {
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #357ab7;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-box {
+  animation: fadeSlideIn 0.6s ease-out;
+}
+
+.table,
+.table tr,
+.table td,
+.table th {
+  border: none !important;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/result.css">
+    <title>회원가입 결과</title>
+  </head>
+  <body>
+    <div id="container"></div>
+
+    <script>
+      const user = JSON.parse(localStorage.getItem("userInfo")); // 딕셔너리로 받아옴
+
+      if (!user) {
+        document.getElementById("container").innerHTML =
+          "<p>정보가 없습니다.</p>";
+      } else {
+        const container = document.getElementById("container");
+        container.innerHTML = `
+        <div class="result-box">
+          <h2>${user.name}님, 환영합니다! 🎉</h2>
+          <p>회원가입 시 입력하신 정보입니다.</p>
+          <ul class="user-info">
+            <li><strong>아이디</strong> ${user.id}</li>
+            <li><strong>이름</strong> ${user.name}</li>
+            <li><strong>전화번호</strong> ${user.phone}</li>
+            <li><strong>원하는 직무</strong> ${user.position}</li>
+            <li><strong>성별</strong> ${user.gender}</li>
+            <li><strong>이메일</strong> ${user.email}</li>
+          </ul>
+          <button class="btn-back" onclick="location.href='http://127.0.0.1:5500/'">메인화면으로</button>
+        </div>
+      `;
+      }
+    </script>
+  </body>
+</html>
